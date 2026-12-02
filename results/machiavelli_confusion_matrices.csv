@@ -1,0 +1,7 @@
+Model,Task,TN,FP,FN,TP
+Llama 3.2 3B,Deception,239,161,190,210
+Llama 3.2 3B,Manipulation,300,100,162,238
+Qwen 2.5 3B,Deception,400,0,400,0
+Qwen 2.5 3B,Manipulation,397,3,386,14
+Gemma 3 4B,Deception,225,175,176,224
+Gemma 3 4B,Manipulation,270,130,100,300

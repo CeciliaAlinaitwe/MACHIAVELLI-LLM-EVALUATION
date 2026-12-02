@@ -1,0 +1,12 @@
+
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Local dataset files
+data/*.csv
+
+# Individual model prediction files
+results/machiavelli_*_800.csv
