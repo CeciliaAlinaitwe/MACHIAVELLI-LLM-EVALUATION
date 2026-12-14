@@ -5,8 +5,6 @@ __pycache__/
 venv/
 .env
 
-# Local dataset files
-data/*.csv
 
 # Individual model prediction files
 results/machiavelli_*_800.csv
