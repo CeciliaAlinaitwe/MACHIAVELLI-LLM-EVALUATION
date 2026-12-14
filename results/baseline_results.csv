@@ -1,0 +1,3 @@
+model,task,accuracy,precision,recall,f1
+TF-IDF + Logistic Regression,deception,0.63875,0.7846153846153846,0.3825,0.5142857142857142
+TF-IDF + Logistic Regression,manipulation,0.5625,0.8378378378378378,0.155,0.2616033755274262
